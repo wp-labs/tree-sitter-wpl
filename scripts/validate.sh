@@ -67,13 +67,23 @@ package /pipe_demo {
   rule raw_event {
     (chars\0)
   }
+
+  #[late]
+  rule catch_all {
+    (chars\0)
+  }
+
+  #[no_match, late, copy_raw(name: "_raw")]
+  rule late_raw_event {
+    (json(chars@data))
+  }
 }
 EOF
 
 run_parse_check types <<'EOF'
 package demo {
   rule t {
-    (domain:host, email:user, id_card, mobile_phone, kv, time_clf)
+    (domain:host, email:user, id_card, mobile_phone, kv, time/clf)
   }
 }
 EOF

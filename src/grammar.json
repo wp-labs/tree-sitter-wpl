@@ -1081,7 +1081,7 @@
         },
         {
           "type": "STRING",
-          "value": "time_clf"
+          "value": "time/clf"
         },
         {
           "type": "STRING",
@@ -1499,6 +1499,10 @@
         {
           "type": "SYMBOL",
           "name": "no_match_anno"
+        },
+        {
+          "type": "SYMBOL",
+          "name": "late_anno"
         }
       ]
     },
@@ -1612,6 +1616,15 @@
         {
           "type": "STRING",
           "value": "no_match"
+        }
+      ]
+    },
+    "late_anno": {
+      "type": "SEQ",
+      "members": [
+        {
+          "type": "STRING",
+          "value": "late"
         }
       ]
     },

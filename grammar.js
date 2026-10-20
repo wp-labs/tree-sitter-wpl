@@ -164,7 +164,7 @@ module.exports = grammar({
         "time",
         "time_2822",
         "time_3339",
-        "time_clf",
+        "time/clf",
         "time_iso",
         "time_timestamp",
         "url",
@@ -236,7 +236,7 @@ module.exports = grammar({
 
     annotation_start: ($) => "#[",
 
-    ann_item: ($) => choice($.tag_anno, $.copy_raw_anno, $.copy_event_parse_anno, $.no_match_anno),
+    ann_item: ($) => choice($.tag_anno, $.copy_raw_anno, $.copy_event_parse_anno, $.no_match_anno, $.late_anno),
 
     tag_anno: ($) =>
       seq("tag", "(", $.tag_kv, repeat(seq(",", $.tag_kv)), ")"),
@@ -250,6 +250,8 @@ module.exports = grammar({
       seq("copy_event_parse", "(", $.tag_kv, ")"),
 
     no_match_anno: ($) => seq("no_match"),
+
+    late_anno: ($) => seq("late"),
 
     _string_literal: ($) =>
       choice($.quoted_string, $.raw_string),

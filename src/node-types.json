@@ -16,6 +16,10 @@
           "named": true
         },
         {
+          "type": "late_anno",
+          "named": true
+        },
+        {
           "type": "no_match_anno",
           "named": true
         },
@@ -410,6 +414,11 @@
   },
   {
     "type": "group_meta",
+    "named": true,
+    "fields": {}
+  },
+  {
+    "type": "late_anno",
     "named": true,
     "fields": {}
   },
@@ -1034,6 +1043,10 @@
     "named": false
   },
   {
+    "type": "late",
+    "named": false
+  },
+  {
     "type": "meta_name",
     "named": true
   },
@@ -1122,15 +1135,15 @@
     "named": false
   },
   {
+    "type": "time/clf",
+    "named": false
+  },
+  {
     "type": "time_2822",
     "named": false
   },
   {
     "type": "time_3339",
-    "named": false
-  },
-  {
-    "type": "time_clf",
     "named": false
   },
   {

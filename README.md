@@ -50,7 +50,8 @@ rule syslog/message {
 }
 ```
 
-Rule and package names support path-style identifiers: `network/http`, `log/syslog`.
+Rule and package names support letters, digits, `_`, `.`, `/`, and `-`, including
+path-style identifiers such as `network/http`, `web-outputs.v1`, and `log/syslog`.
 
 ### Fields
 
